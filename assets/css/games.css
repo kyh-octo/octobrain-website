@@ -1,7 +1,7 @@
 /* Indie games retain the studio's yellow accent. */
 .games-hero{padding:112px 0 66px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 85% 40%,rgba(242,245,63,.08),transparent 50%);border-bottom:1px solid rgba(242,245,63,.13)}
 .games-hero .container{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);column-gap:4vw;justify-items:start;align-items:center}
-.gear-cover{grid-column:2;grid-row:1/6;width:100%;height:auto;border-radius:14px;box-shadow:0 16px 40px #0005}
+.gear-cover{aspect-ratio:16/9;background:#000;scroll-margin-top:96px;grid-column:2;grid-row:1/6;width:100%;height:auto;border-radius:14px;box-shadow:0 16px 40px #0005}
 .page-back{font-size:13px;display:inline-flex;align-items:center;min-height:44px;margin-bottom:24px}
 .page-back:hover{color:var(--yellow)}
 .games-hero h1{font-size:clamp(36px,4.7vw,60px);letter-spacing:-.04em;line-height:1.25;margin:22px 0}
